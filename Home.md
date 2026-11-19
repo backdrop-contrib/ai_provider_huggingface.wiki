@@ -1,3 +1,5 @@
+## AI Provider Hugging Face
+
 Connect Backdrop’s AI features to models hosted by Hugging Face. Use the shared Inference Router or a Dedicated Inference Endpoint that you manage. Use it for chat, text generation, and search embeddings. Some chat models can also analyze images or call tools.
 
 ## Set up
